@@ -1,0 +1,18 @@
+{
+  "name": "容量・価格比較",
+  "short_name": "容量比較",
+  "description": "容量と価格から同じ単価の参考価格を比較します",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#14532d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
